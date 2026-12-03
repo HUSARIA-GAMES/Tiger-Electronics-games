@@ -1,5 +1,5 @@
-# Tiger-games
-Tiger LCD games
+# Tiger-Electronics-games
+Tiger Electronics LCD games
 
 (-Russian translation, Latin transcription, Polish translation, English translation)
 
